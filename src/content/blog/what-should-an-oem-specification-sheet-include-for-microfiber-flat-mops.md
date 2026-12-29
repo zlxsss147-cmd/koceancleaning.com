@@ -5,7 +5,7 @@ pubDate: 2026-12-29
 updatedDate: 2026-12-29
 category: "OEM & Quality"
 tags: ["OEM microfiber flat mop", "flat mop specification sheet", "mop pad tech pack", "microfiber gsm tolerance", "wash durability test", "AQL inspection mop", "private label flat mop", "OEM cleaning products China", "hook and loop peel strength", "golden sample approval"]
-heroImage: "/images/blog/microfiber-flat-mop/aluminum-flat-mop-tile.jpg"
+heroImage: "/images/blog/oem-flat-mop-spec/oem-spec-hero.jpg"
 faq:
   - q: "What is an OEM specification sheet for a microfiber flat mop?"
     a: "It is a controlled document that defines exactly what a supplier must make and how the buyer will accept it. Unlike a catalog page, a working OEM spec sheet covers product identity, fiber composition, fabric construction and gsm with tolerances, dimensions, backing and edge construction, performance targets with named test methods, wash durability conditions, color and colorfastness, packaging and labeling, compliance documents, and sampling/acceptance rules such as AQL."
@@ -22,7 +22,7 @@ faq:
 draft: false
 ---
 
-![A complete aluminum microfiber flat mop with a blue swivel joint and reusable white-green pad on dark tile — the finished assembly that an OEM specification sheet must define down to the pad, backing and packaging.](/images/blog/microfiber-flat-mop/aluminum-flat-mop-tile.jpg)
+![Four color-coded microfiber flat mop pads in yellow, green, blue and red, showing the white backing, bound edges, woven zone labels and hanging loops — the details an OEM specification sheet must define.](/images/blog/oem-flat-mop-spec/oem-spec-hero.jpg)
 
 **The short answer: an OEM specification sheet for a microfiber flat mop must make every quality claim measurable and testable — fiber composition, gsm and dimensions with tolerances, backing and edge construction, performance targets tied to a named test method, wash-durability conditions, colorfastness, packaging and labeling, compliance documents, and AQL acceptance rules. A page of adjectives is not a specification; a signed spec plus a golden sample is what prevents disputes.**
 
@@ -47,7 +47,7 @@ In private-label and contract manufacturing, the spec sheet sits between your pu
 
 ## 1–3. Define the material, not just the word "microfiber"
 
-![A blue-edged bound microfiber flat mop pad peeled back from a black hook-and-loop aluminum frame, showing the white backing and split microfiber face — the construction details a spec sheet must pin down.](/images/blog/microfiber-flat-mop/flat-mop-hero-v2.jpg)
+![Close-up of a blue microfiber flat mop pad face showing dense looped split-fiber pile and rounded bound edge — pile height, fiber structure and edge finishing are all specifiable, measurable fields.](/images/blog/oem-flat-mop-spec/oem-spec-face-detail.jpg)
 
 Start with the fiber and fabric, because this is where most vague specifications begin:
 
@@ -59,9 +59,13 @@ Start with the fiber and fabric, because this is where most vague specifications
 
 If you are sourcing a complete mop rather than a replacement pad, also specify the frame material, swivel angle, locking mechanism and pole diameter. Our [flat mop buying guide by floor type](/blog/how-to-choose-a-microfiber-flat-mop-for-different-floor-types/) explains how those choices relate to floor performance.
 
+![Three flat mop pads of different lengths with green bound edges, white backing, four-color woven labels and hanging tabs — multiple SKUs in one program need separate dimensions, tolerances and label references.](/images/blog/oem-flat-mop-spec/oem-spec-size-variants.jpg)
+
 ## 4–5. Backing and edge construction deserve their own lines
 
 The face fabric usually gets all the attention, but the attachment is the part that fails first in real use.
+
+![Layered blue microfiber flat mop pads showing dense pile, reinforced bound edge and stitching detail — edge binding, seam density and corner construction belong in the spec alongside the backing.](/images/blog/oem-flat-mop-spec/oem-spec-pile-binding.jpg)
 
 | Attachment | Specify | Typical failure to guard against |
 |---|---|---|
@@ -86,8 +90,6 @@ A number without a method is not a specification. For each performance claim, de
 The same discipline applies to wash durability. **"Machine washable up to 300 cycles" is not testable unless you also define the temperature, detergent, drying method, excluded chemicals and the performance level required at cycle 300.** Spell out that no bleach, fabric softener or high-heat drying is used, matching the care guidance in [How to Wash Microfiber Cloths](/blog/how-to-wash-microfiber-cloths/).
 
 ## 8–9. Color, labeling and packaging
-
-![Five color-coded chenille pocket flat mop pads in orange, green, pink, blue and magenta — color consistency and zone coding must be controlled by lab dips and colorfastness limits in an OEM spec.](/images/blog/microfiber-flat-mop/chenille-pocket-pads.jpg)
 
 For commercial buyers, color is a functional requirement, not decoration. Reference a Pantone code or factory-approved lab dip for each zone color, set a colorfastness minimum, and confirm that dyed lots stay within an agreed shade band.
 
